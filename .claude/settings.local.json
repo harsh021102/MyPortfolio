@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create *)",
+      "Bash(CI=true npx create-vite@latest . --template react --overwrite)",
+      "Bash(npm install *)",
+      "Bash(npx tailwindcss *)",
+      "Bash(npm uninstall *)",
+      "Bash(mkdir -p \"/c/Users/harsh.pratapsingh/Downloads/Portfolio/.claude\")",
+      "Bash(node -e \"const icons = require\\('lucide-react'\\); console.log\\(Object.keys\\(icons\\).filter\\(k => /github|linked|mail|git/i.test\\(k\\)\\)\\)\")",
+      "Bash(node -e ' *)",
+      "Bash(node -e \"const pkg = require\\('lucide-react/package.json'\\); console.log\\(pkg.name, pkg.version, pkg.description, pkg.homepage\\)\")",
+      "Bash(npm run *)"
+    ]
+  }
+}
